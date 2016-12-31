@@ -10,3 +10,5 @@ Add map for moment.js and ng2-bootstrap in system.js config
     'moment': 'node_modules/moment/moment.js',
     'ng2-bootstrap/ng2-bootstrap': 'node_modules/ng2-bootstrap/bundles/ng2-bootstrap.umd.js',
 ```
+
+[NgModule의 필요성](https://auth0.com/blog/angular-2-ngmodules/)
